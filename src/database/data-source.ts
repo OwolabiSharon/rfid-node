@@ -13,7 +13,7 @@ export const AppDataSource = new DataSource({
   ...(!["test", "development"].includes(process.env.NODE_ENV as string) && {
     ssl: { ca: readFileSync(path.join(__dirname, `../pre-start/env/ca-certificate.cer`)).toString() },
   }),
-  synchronize: false,
+  synchronize: true,
   // logging: process.env.NODE_ENV == "development",
   logging: false,
   entities: [__dirname + "/entity/*.{js,ts}"],

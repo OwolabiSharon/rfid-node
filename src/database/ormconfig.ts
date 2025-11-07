@@ -43,7 +43,7 @@ export const migrationDataSource = new DataSource({
       ).toString(),
     },
   }),
-  synchronize: false,
+  synchronize: true,
   logging: true,
   entities: [__dirname + "/entity/*.{js,ts}"],
   subscribers: [__dirname + "/subscriber/*.{js,ts}"],
