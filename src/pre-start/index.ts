@@ -29,7 +29,7 @@ interface ICommandLineOptions {
 
   // Set the env file
   const result2 = dotenv.config({
-    path: path.join(__dirname, `env/${options.node_env}.env`)
+    path: `/etc/secrets/${options.node_env}.env`
   });
   if (result2.error) {
     throw result2.error;
